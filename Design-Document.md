@@ -29,6 +29,7 @@ A user opens the app… and decides whether they want to do personal stats or te
 [What controllers will we need? What will they do?]
 - Player view controller
 - Game view controller
+- Games table view controller
 - Placement view controller
 ​
 ## Other
